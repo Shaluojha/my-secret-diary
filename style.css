@@ -1,0 +1,120 @@
+body {
+  background: linear-gradient(to right, #fbc2eb, #a6c1ee);
+  font-family: Georgia, serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* BOXES */
+.login-box, .diary {
+  background: white;
+  width: 380px;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+/* INPUTS */
+input, textarea, select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-family: inherit;
+}
+
+textarea {
+  height: 120px;
+  resize: none;
+}
+
+/* BUTTONS */
+button {
+  width: 100%;
+  margin-top: 15px;
+  padding: 10px;
+  background: #d63384;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+button:hover {
+  background: #b82d6f;
+}
+
+/* DATE */
+.date {
+  color: gray;
+  font-size: 14px;
+}
+
+/* ENTRIES */
+#savedEntries {
+  text-align: left;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+#savedEntries hr {
+  border: none;
+  border-top: 1px dashed #ddd;
+  margin: 8px 0;
+}
+
+/* ERROR */
+#error {
+  color: red;
+  font-size: 13px;
+}
+
+/* MUSIC BUTTON */
+.music-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #6f42c1;
+  width: auto;
+  border-radius: 30px;
+  padding: 10px 18px;
+}
+
+/* DARK BUTTON */
+.dark-btn {
+  position: fixed;
+  bottom: 70px;
+  right: 20px;
+  background: #212529;
+  width: auto;
+  border-radius: 30px;
+  padding: 10px 18px;
+}
+
+/* DARK MODE */
+body.dark {
+  background: linear-gradient(to right, #232526, #414345);
+}
+
+body.dark .login-box,
+body.dark .diary {
+  background: #1e1e1e;
+  color: #f1f1f1;
+}
+
+body.dark textarea,
+body.dark input,
+body.dark select {
+  background: #2c2c2c;
+  color: white;
+  border: 1px solid #555;
+}
+
+body.dark button {
+  background: #6f42c1;
+}

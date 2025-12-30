@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Secret Diary</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOGIN -->
+  <div id="login" class="login-box">
+    <h2>🔐 My Diary</h2>
+    <input type="password" id="password" placeholder="Enter password">
+    <button onclick="checkPassword()">Enter</button>
+    <p id="error"></p>
+  </div>
+
+  <!-- DIARY -->
+  <div id="diary" class="diary" style="display:none;">
+    <h1>🌸 My Diary 🌸</h1>
+    <p class="date" id="date"></p>
+
+    <select id="category">
+      <option value="📝 Thoughts">📝 Thoughts</option>
+      <option value="✨ Quotes">✨ Quotes</option>
+      <option value="💫 Shayari">💫 Shayari</option>
+    </select>
+
+    <textarea id="entry" placeholder="Write your heart here... 💭"></textarea>
+    <button onclick="saveEntry()">Save</button>
+
+    <h2>📖 My Pages</h2>
+    <div id="savedEntries"></div>
+  </div>
+
+  <!-- MUSIC -->
+  <audio id="lofiMusic" loop>
+    <source src="lofi.mp3" type="audio/mp3">
+  </audio>
+
+  <button class="music-btn" onclick="toggleMusic()">🎵 Play Music</button>
+  <button class="dark-btn" onclick="toggleDark()">🌙 Dark Mode</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
